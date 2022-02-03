@@ -7,3 +7,4 @@
 05. SceneLoader     
 06. Main Menu   
 07. GamePlay
+08. LoadLocation
