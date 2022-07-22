@@ -9,3 +9,4 @@
 07. GamePlay
 08. LoadLocation
 09. Group화
+10. Location
